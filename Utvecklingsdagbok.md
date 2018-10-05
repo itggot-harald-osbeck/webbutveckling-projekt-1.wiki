@@ -1,3 +1,14 @@
+#### 04/10 - 2018
+Vad gick bra?
+Vi skapade en grund till framsidan av vår fanpage. 
+
+Vad hade vi för problem?
+Osäkerhet med kod som löstes med enkla Google sökningar.
+
+Vad ska vi göra nästa gång?
+Fortsätta på framsidan och utveckla den innehållsmässigt samt designmässigt. 
+
+
 #### 20/9 - 2018
 Vad gick bra?
 Vi fick idéen för hemsidan de olika sidorna som ska vara på hemsida. 
@@ -7,3 +18,5 @@ Osäkerhet om design och om det följer temat
 
 Vad ska vi göra nästa gång?
 börja utveckla hemsidan
+
+
