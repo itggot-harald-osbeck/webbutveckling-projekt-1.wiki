@@ -1,3 +1,13 @@
+#### 11/10 - 2018
+Vad gick bra?
+Vi blev klara med startsidans grund och har börjat med de andra sidorna.
+
+Vad hade vi för problem?
+Problem uppstod när vi försökte göra stripes men vi löste det någorlunda.
+
+Vad ska vi göra nästa gång?
+Nästa gång kommer vi fortsätta med att utveckla alla sidor samt förbättra designen.
+
 #### 04/10 - 2018
 Vad gick bra?
 Vi skapade en grund till framsidan av vår fanpage. 
