@@ -1,3 +1,6 @@
+#### 18/10 - 2018 #2
+Vi la till mer innehåll och blev klara med våran preliminära hemsida. 
+
 #### 18/10 - 2018
 Vad gick bra?
 Vi blev klara med "Historia" sidan och använde ett nytt command position: sticky
