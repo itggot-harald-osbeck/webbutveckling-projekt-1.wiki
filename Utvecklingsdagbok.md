@@ -1,3 +1,13 @@
+#### 18/10 - 2018
+Vad gick bra?
+Vi blev klara med "Historia" sidan och använde ett nytt command position: sticky
+
+Vad hade vi för problem?
+Vi hann inte färdigt med det vi planerade att göra. 
+
+Vad ska vi göra nästa gång?
+N/A
+
 #### 11/10 - 2018
 Vad gick bra?
 Vi blev klara med startsidans grund och har börjat med de andra sidorna.
